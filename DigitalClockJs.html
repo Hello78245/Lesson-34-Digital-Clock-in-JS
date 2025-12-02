@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>
+            Digital Clock in Js
+        </title>
+    </head>
+    <body>
+        <div id="ClockDisplay" onload="itstime()"></div> 
+        <script>
+            function itstime(){
+            var d=date.getDays();
+            var h=date.getHours();
+            var m= date.getMinutes();
+            var s= date.getSeconds();
+            session= "AM";
+            var Date= newDate();
+            if(d<12){
+              d= d-12;
+            }
+            if (d==0){
+                d=12;
+                session="PM";
+            }
+        }
+        </script>
+    </body>
+</html>
